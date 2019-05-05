@@ -1,0 +1,1 @@
+https://ferrous-systems.github.io/rust-three-days-course/presentation/toc/english.html
